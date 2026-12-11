@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Explore Rogem Talisic's Virtual Assistant portfolio, including live Google Sheets demos and administrative support practice projects.">
+
+  <title>Portfolio | Rogem Talisic</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .portfolio-page {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 0;
+    }
+
+    .portfolio-page h1 {
+      font-size: clamp(36px, 6vw, 52px);
+      margin: 12px 0;
+    }
+
+    .portfolio-page h1 span {
+      color: #38bdf8;
+    }
+
+    .portfolio-intro {
+      color: #aab6c8;
+      line-height: 1.8;
+      max-width: 750px;
+      margin-bottom: 35px;
+    }
+
+    .spreadsheet-section {
+      margin: 35px 0 65px;
+      padding: 25px;
+      background: #102239;
+      border: 1px solid #287da5;
+      border-radius: 18px;
+    }
+
+    .section-label {
+      color: #38bdf8;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .spreadsheet-section h2 {
+      font-size: 25px;
+      margin: 12px 0;
+    }
+
+    .spreadsheet-section p {
+      color: #aab6c8;
+      line-height: 1.7;
+    }
+
+    .spreadsheet-frame {
+      width: 100%;
+      height: 620px;
+      margin: 22px 0;
+      overflow: hidden;
+      background: white;
+      border-radius: 10px;
+    }
+
+    .spreadsheet-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .spreadsheet-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .selected-section {
+      margin: 60px 0;
+    }
+
+    .selected-section h2 {
+      font-size: 29px;
+      margin: 12px 0;
+    }
+
+    .selected-intro {
+      color: #aab6c8;
+      line-height: 1.7;
+      margin-bottom: 25px;
+    }
+
+    .selected-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .sample-card {
+      background: #102239;
+      border: 1px solid #254564;
+      border-radius: 15px;
+      padding: 25px;
+      transition: .3s;
+    }
+
+    .sample-card:hover {
+      transform: translateY(-5px);
+      border-color: #38bdf8;
+    }
+
+    .sample-icon {
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .sample-label {
+      color: #38bdf8;
+      font-size: 11px;
+      letter-spacing: 1px;
+      font-weight: bold;
+    }
+
+    .sample-card h3 {
+      font-size: 18px;
+      margin: 12px 0;
+    }
+
+    .sample-card p {
+      color: #aab6c8;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .sample-tool {
+      color: #38bdf8 !important;
+      font-size: 12px !important;
+      margin-top: 15px;
+    }
+
+    .portfolio-note {
+      background: #102239;
+      border-left: 3px solid #38bdf8;
+      padding: 20px;
+      color: #aab6c8;
+      font-size: 13px;
+      line-height: 1.8;
+      margin: 45px 0;
+      border-radius: 5px;
+    }
+
+    .portfolio-cta {
+      background: #102239;
+      padding: 35px;
+      border-radius: 15px;
+      margin-top: 50px;
+    }
+
+    .portfolio-cta h2 {
+      margin: 12px 0;
+    }
+
+    .portfolio-cta p {
+      color: #aab6c8;
+      line-height: 1.7;
+    }
+
+    @media(max-width: 650px) {
+      .portfolio-page {
+        padding: 40px 0;
+      }
+
+      .selected-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .spreadsheet-section {
+        padding: 15px;
+      }
+
+      .spreadsheet-frame {
+        height: 520px;
+      }
+
+      .spreadsheet-actions {
+        flex-direction: column;
+      }
+
+      .spreadsheet-actions .btn {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="header">
+  <a href="index.html" class="logo">ROGEM<span>.</span></a>
+
+  <nav class="navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main class="portfolio-page">
+
+  <p class="section-label">MY WORK & PRACTICE PROJECTS</p>
+
+  <h1>My <span>Portfolio</span></h1>
+
+  <p class="portfolio-intro">
+    Welcome to my portfolio! Explore my practice projects
+    showcasing data entry, spreadsheet management,
+    document preparation, online research, and
+    administrative organization.
+  </p>
+
+  <!-- LIVE SPREADSHEET DEMO -->
+
+  <section class="spreadsheet-section">
+
+    <p class="section-label">LIVE SPREADSHEET DEMO</p>
+
+    <h2>Virtual Assistant Portfolio – 15 Projects</h2>
+
+    <p>
+      Explore my Google Sheets workbook containing
+      15 administrative practice projects, including
+      customer records, sales tracking, expense monitoring,
+      inventory management, appointment tracking,
+      formulas, dropdowns, and dashboard reports.
+    </p>
+
+    <div class="spreadsheet-frame">
+      <iframe
+        src="https://docs.google.com/spreadsheets/d/e/2PACX-1vS_CpDf728CSH2SWbtUIuboQDhgC0VdiY3eQCxmzkARxiuxJIHKVHHCU5jchnTf1UHmsSNC4EgjQZYZ/pubhtml"
+        title="Rogem Talisic Live Google Sheets Portfolio"
+        loading="lazy">
+      </iframe>
+    </div>
+
+    <div class="spreadsheet-actions">
+
+      <a
+        href="https://docs.google.com/spreadsheets/d/e/2PACX-1vS_CpDf728CSH2SWbtUIuboQDhgC0VdiY3eQCxmzkARxiuxJIHKVHHCU5jchnTf1UHmsSNC4EgjQZYZ/pubhtml"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn primary">
+        Open Full Spreadsheet Demo ↗
+      </a>
+
+      <a href="contact.html" class="btn secondary">
+        Hire Me
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- SELECTED PRACTICE PROJECTS -->
+
+  <section class="selected-section">
+
+    <p class="section-label">OTHER SKILLS</p>
+
+    <h2>Selected Practice Projects</h2>
+
+    <p class="selected-intro">
+      Additional examples of my developing administrative
+      and Virtual Assistant skills.
+    </p>
+
+    <div class="selected-grid">
+
+      <article class="sample-card">
+        <div class="sample-icon">📄</div>
+        <span class="sample-label">GOOGLE DOCS</span>
+        <h3>Professional Business Documents</h3>
+        <p>
+          Practice in creating business letters,
+          meeting minutes, reports, and professionally
+          formatted documents.
+        </p>
+        <p class="sample-tool">TOOLS: Google Docs</p>
+      </article>
+
+      <article class="sample-card">
+        <div class="sample-icon">📊</div>
+        <span class="sample-label">MICROSOFT EXCEL</span>
+        <h3>Spreadsheet Reporting</h3>
+        <p>
+          Practice in organizing data, using formulas,
+          preparing summaries, and creating reports.
+        </p>
+        <p class="sample-tool">TOOLS: Microsoft Excel</p>
+      </article>
+
+      <article class="sample-card">
+        <div class="sample-icon">📅</div>
+        <span class="sample-label">ADMIN SUPPORT</span>
+        <h3>Appointment & Task Organization</h3>
+        <p>
+          Practice in organizing schedules, tracking
+          tasks, monitoring inquiries, and managing
+          administrative activities.
+        </p>
+        <p class="sample-tool">TOOLS: Google Workspace</p>
+      </article>
+
+      <article class="sample-card">
+        <div class="sample-icon">🔎</div>
+        <span class="sample-label">WEB RESEARCH</span>
+        <h3>Business Information Research</h3>
+        <p>
+          Practice in collecting business information,
+          comparing details, and organizing research
+          findings.
+        </p>
+        <p class="sample-tool">TOOLS: Google Search | Google Sheets</p>
+      </article>
+
+      <article class="sample-card">
+        <div class="sample-icon">📁</div>
+        <span class="sample-label">FILE MANAGEMENT</span>
+        <h3>Digital File Organization</h3>
+        <p>
+          Practice in organizing folders, applying
+          consistent file names, and maintaining
+          structured digital records.
+        </p>
+        <p class="sample-tool">TOOLS: Google Drive</p>
+      </article>
+
+    </div>
+
+  </section>
+
+  <!-- PORTFOLIO DISCLOSURE -->
+
+  <div class="portfolio-note">
+    <strong>Portfolio Disclosure</strong><br>
+    All displayed samples are self-created practice projects
+    for skills demonstration. They are not presented as
+    paid client assignments.
+  </div>
+
+  <!-- CONTACT CALL TO ACTION -->
+
+  <section class="portfolio-cta">
+    <p class="section-label">LET'S WORK TOGETHER</p>
+
+    <h2>Have a project in mind?</h2>
+
+    <p>
+      I would be happy to discuss how I can assist with
+      your data entry and administrative support needs.
+    </p>
+
+    <a href="contact.html" class="btn primary">
+      Contact Me
+    </a>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© 2026 Rogem Talisic. All Rights Reserved.</p>
+  <p>Virtual Assistant | Data Entry | Administrative Support</p>
+</footer>
+
+</body>
+</html>
